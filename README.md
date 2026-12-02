@@ -2,7 +2,7 @@
 
 **Upload PDFs, Word files, text and Markdown, sort them into folders, and ask questions in plain English. Answers come only from your documents, with the source file and passage cited under each one.** Retrieval runs locally (sentence-transformer embeddings in ChromaDB); only the final answer-writing step calls a language model.
 
-> A personal project. Single user, no authentication, runs on your own machine. See [Limits](#limits).
+> Built during Ananya's Atlassian Mentorship Program (DSA and Backend track, November 2025 to May 2026). Single user, no authentication, runs on your own machine. See [Limits](#limits).
 
 **Contents:** [Problem](#problem-statement) · [Solution](#solution) · [Screenshots](#screenshots) · [File structure](#file-structure) · [User flow](#user-flow) · [LLD](#low-level-design-lld) · [HLD](#high-level-design-hld) · [Scaling](#how-it-would-scale) · [USP](#usp-what-is-different) · [Tools](#tools-and-software-used) · [Principles](#principles-used) · [Requirements](#functional-and-non-functional-requirements) · [Results](#results) · [Run it](#run-it) · [Limits](#limits)
 
